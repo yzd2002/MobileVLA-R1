@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mobilevla-r1"
+version = "1.0.0"
+description = "MobileVLA-R1: Reinforcing Vision-Language-Action for Mobile Robots"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.7", "transformers==4.51.3", "peft==0.15.2", "accelerate==1.6.0",
+    "safetensors", "sentencepiece", "numpy<2", "pillow",
+]
+
+[project.optional-dependencies]
+geometry = ["point-transformer-v3==0.1.2"]
+
+[tool.black]
+line-length = 120
+
+[tool.setuptools.packages.find]
+include = ["mobilevla*"]

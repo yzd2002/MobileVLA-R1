@@ -65,6 +65,10 @@ Real-world deployment on a quadruped robot validates robust performance in compl
 - [x] Release MobileVLA-CoT dataset.
 - [x] Upload the code.
 
+## December 2026 navigation experiments
+
+The revised manuscript reports 62.0% success on R2R-CE val-unseen and 61.7% on the RxR-CE en-US val-unseen cohort. The December release includes the supplied source snapshot and compiled manuscript. The verification report documents how to reconstruct these scores from the author-supplied episode logs. [December release](releases/2026-12-27) · [Code and experiment verification](CODE_VERIFY.md)
+
 ## Training and evaluation
 
 The training scripts enable `--use_pretrained_geometry True`. SigLIP encodes the RGB history, Depth Anything V2 encodes depth maps and Point Transformer V3 encodes point clouds. Each encoder stays frozen while LoRA adapts the language model and the three projections. The same sensor inputs are used for supervised training, policy optimization and inference.
